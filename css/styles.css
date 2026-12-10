@@ -1,0 +1,76 @@
+/* Färger från Respawn After Bedtime. Gemensam layout för båda labbarna. */
+:root {
+  color-scheme: dark;
+  --bg: #00101f; --header: #001326; --surface: #071d31; --text: #f5f8ff;
+  --muted: #abc0d5; --cyan: #00d9f4; --violet: #d3a6ff; --line: #285071;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 system-ui, sans-serif; }
+[hidden] { display: none !important; }
+img, video { display: block; max-width: 100%; }
+a { color: var(--cyan); text-underline-offset: .25em; }
+a:hover { color: var(--text); }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+.skip { position: absolute; z-index: 3; left: 1rem; top: .7rem; transform: translateY(-160%); padding: .6rem 1rem; background: var(--header); }
+.skip:focus { transform: none; }
+.sr { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.shell { width: min(100% - 2rem, 74rem); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); background: var(--header); }
+.header-inner { min-height: 4.65rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.brand { display: flex; gap: .6rem; align-items: center; font-weight: 850; text-transform: uppercase; line-height: 1.06; letter-spacing: .07em; font-size: .73rem; white-space: nowrap; }
+.brand img { flex: 0 0 24px; }
+nav { display: flex; gap: .35rem; }
+nav a { min-width: 44px; min-height: 44px; display: grid; place-items: center; padding-inline: .5rem; border-bottom: 2px solid transparent; text-decoration: none; color: var(--text); font: 700 .95rem ui-monospace, Consolas, monospace; }
+nav a[aria-current="page"] { color: var(--cyan); border-bottom-color: var(--cyan); }
+nav a:hover { background: var(--surface); }
+.course { display: none; color: var(--muted); font: 700 .72rem ui-monospace, Consolas, monospace; letter-spacing: .09em; }
+.intro { display: grid; gap: 1.8rem; align-items: center; padding-block: clamp(2.5rem, 7vw, 6rem); }
+.eyebrow { margin: 0 0 .95rem; text-transform: uppercase; letter-spacing: .10em; font: 700 .76rem/1.5 ui-monospace, Consolas, monospace; color: var(--muted); }
+.eyebrow span { color: var(--cyan); display: inline-block; border: 1px solid var(--line); margin-right: .38rem; padding: .15rem .34rem; }
+h1, h2, h3 { margin: 0; line-height: 1.08; }
+h1 { font-size: clamp(2.3rem, 6.4vw, 5.85rem); font-weight: 900; text-transform: uppercase; letter-spacing: -.055em; }
+h1 em { font-style: normal; color: var(--cyan); }
+.lead { font-size: clamp(1rem, 2vw, 1.2rem); color: #d6e5f4; max-width: 39ch; margin-block: 1.1rem 1.5rem; }
+.button { display: inline-flex; gap: .9rem; align-items: center; justify-content: center; min-height: 44px; padding: .65rem 1rem; border: 1px solid var(--cyan); border-radius: .3rem; background: #001a2d; color: var(--text); font: inherit; font-weight: 750; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--cyan); color: var(--bg); }
+.intro-art { position: relative; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: .6rem; box-shadow: .45rem .45rem 0 #191942; background: var(--header); }
+.intro-art img { width: 100%; height: auto; }
+.intro-art figcaption { padding: .45rem .7rem; color: var(--muted); font-size: .81rem; }
+.section { border-top: 1px solid var(--line); padding-block: clamp(2.3rem, 5vw, 4rem); scroll-margin-top: 1rem; }
+.section-heading { margin-bottom: 1.4rem; }
+h2 { font-size: clamp(1.7rem, 4vw, 3rem); letter-spacing: -.03em; }
+.film-frame { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; background: radial-gradient(ellipse at 60% 20%, #28204d 0%, #091d33 54%, #001426 100%); border: 1px solid var(--line); border-radius: .6rem; overflow: hidden; max-width: 57rem; }
+.film-frame iframe { width: 100%; height: 100%; border: 0; position: absolute; inset: 0; }
+.film-frame:focus-within { outline: 3px solid var(--cyan); outline-offset: 4px; }
+.film-message { display: grid; justify-items: center; gap: .6rem; color: var(--muted); text-align: center; padding: 1rem; }
+.film-message p { margin: 0; }
+.cards { display: grid; gap: .9rem; }
+.card { border: 1px solid var(--line); border-top: 2px solid var(--violet); background: var(--surface); padding: 1.2rem; border-radius: .45rem; }
+.card-number { color: var(--violet); font: 700 .83rem ui-monospace, Consolas, monospace; }
+.card h3 { margin-top: .55rem; font-size: 1.24rem; }
+.card p { margin: .55rem 0 0; color: #d6e5f4; }
+.card .pending { color: var(--muted); margin-top: .9rem; font-size: .9rem; }
+.note { margin: 1rem 0 0; }
+.muted { color: var(--muted); }
+.video-hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(29rem, 68vh, 42rem); background: var(--header); border-bottom: 1px solid var(--line); }
+.video-hero + .section { border-top: 0; }
+.hero-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% center; z-index: -2; }
+#stillbild { z-index: -3; }
+#rgb-video { z-index: -2; }
+.video-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(0, 16, 31, .97) 0%, rgba(0, 16, 31, .88) 45%, rgba(0, 16, 31, .52) 100%); }
+.video-copy { padding-block: 2.8rem; }
+.media-status { max-width: 41ch; margin: 0 0 1rem; color: #e4ecf8; font-size: .9rem; }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); background: var(--header); }
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .2rem 1rem; padding-block: 1.15rem; font-size: .88rem; }
+@media (min-width: 42rem) {
+  .shell { width: min(100% - 4rem, 74rem); }
+  .course { display: inline; }
+  nav { gap: .75rem; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 58rem) {
+  .intro { grid-template-columns: 1fr .95fr; gap: clamp(2rem, 5vw, 4.5rem); }
+}
+@media (max-width: 28rem) {
+  .video-hero::before { background: rgba(0, 16, 31, .82); }
+}

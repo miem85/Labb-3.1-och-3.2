@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="En ljudlös RGB-loop från datorn som videobakgrund för laboration 3.2 i Bildbehandling II.">
+  <title>3.2 Videobakgrund | Gaming efter läggdags</title>
+  <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/media-config.js"></script>
+  <script defer src="js/media.js"></script>
+</head>
+<body>
+  <a class="skip" href="#innehall">Hoppa till innehållet</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand"><img src="images/gamepad.svg" alt="" width="24" height="24"><span>Gaming<br>efter läggdags</span></div>
+      <nav aria-label="Laborationer">
+        <a href="index.html"><span class="sr">Laboration </span>3.1</a>
+        <a href="labb-3-2.html" aria-current="page"><span class="sr">Laboration </span>3.2</a>
+      </nav>
+      <span class="course">DT200G / BILDBEHANDLING II</span>
+    </div>
+  </header>
+  <main id="innehall">
+    <section class="video-hero" aria-labelledby="titel">
+      <img class="hero-media" id="stillbild" src="images/gaming.webp" alt="" width="1420" height="798">
+      <video class="hero-media" id="rgb-video" aria-hidden="true" muted loop playsinline preload="none" hidden></video>
+      <div class="shell video-copy">
+        <p class="eyebrow"><span>02</span> Laboration 3.2 / Videobakgrund</p>
+        <h1 id="titel">Bakom<br><em>glaset.</em></h1>
+        <p class="lead">Roterande fläktar och långsamt pulserande ljus. Ett närgånget perspektiv på datorn bakom spelandet.</p>
+        <p class="media-status" id="video-status" aria-live="polite">Tillfällig stillbild. Den egenfilmade RGB-videon läggs in när den är klar.</p>
+        <button class="button" id="video-control" aria-controls="rgb-video" type="button" hidden>Spela bakgrundsvideo</button>
+      </div>
+    </section>
+    <section class="section shell" aria-labelledby="teknik">
+      <div class="section-heading"><p class="eyebrow"><span>01</span> Så fungerar sidan</p><h2 id="teknik">Tekniken bakom</h2></div>
+      <div class="cards">
+        <article class="card"><span class="card-number" aria-hidden="true">01</span><h3>Video bakom texten</h3><p>Ett HTML-element för video ligger absolut positionerat bakom rubriken. CSS med <code>object-fit: cover</code> fyller ytan utan att töja bilden. Ett mörkt lager ovanpå håller texten läsbar.</p></article>
+        <article class="card"><span class="card-number" aria-hidden="true">02</span><h3>Rörelse på besökarens villkor</h3><p>Videon loopar tyst när den får starta automatiskt. Pausknappen stannar den. För den som valt minskad rörelse visas en stillbild tills besökaren själv väljer att starta.</p></article>
+        <article class="card"><span class="card-number" aria-hidden="true">03</span><h3>Format och filstorlek</h3><p>Planerat format: MP4 med H.264 och utan ljudspår.</p><p class="pending">Kompletteras med faktisk längd, upplösning, filstorlek och exportinställningar.</p></article>
+      </div>
+      <p class="muted note">Teknisk referens: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video">MDN om videoelementet</a> och <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit">MDN om object-fit</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>Mikael Emanuelsson</span><span>Bildbehandling II · Mittuniversitetet</span></div></footer>
+</body>
+</html>
