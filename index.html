@@ -1,63 +1,206 @@
 <!doctype html>
 <html lang="sv">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gaming som fritidsintresse. En film för laboration 3.1 i Bildbehandling II.">
-  <title>3.1 Filma och redigera | Gaming efter läggdags</title>
-  <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
-  <link rel="stylesheet" href="css/styles.css">
-  <script defer src="js/media-config.js"></script>
-  <script defer src="js/media.js"></script>
-</head>
-<body>
-  <a class="skip" href="#innehall">Hoppa till innehållet</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <div class="brand"><img src="images/gamepad.svg" alt="" width="24" height="24"><span>Gaming<br>efter läggdags</span></div>
-      <nav aria-label="Laborationer">
-        <a href="index.html" aria-current="page"><span class="sr">Laboration </span>3.1</a>
-        <a href="labb-3-2.html"><span class="sr">Laboration </span>3.2</a>
-      </nav>
-      <span class="course">DT200G / BILDBEHANDLING II</span>
-    </div>
-  </header>
-  <main id="innehall">
-    <section class="intro shell" aria-labelledby="titel">
-      <div class="intro-copy">
-        <p class="eyebrow"><span>01</span> Laboration 3.1 / Filma och redigera</p>
-        <h1 id="titel">Gaming.<br><em>Mer än ett spel.</em></h1>
-        <p class="lead">En kortfilm om vad som gör gaming till ett fritidsintresse: tekniken, spelupplevelsen och stunden vid datorn.</p>
-        <a class="button" href="#filmen">Till filmen <span aria-hidden="true">↓</span></a>
-      </div>
-      <figure class="intro-art">
-        <img src="images/gaming.webp" width="1420" height="798" alt="En person spelar vid en dator i ett mörkt rum med neonbelysning.">
-        <figcaption>Illustration från Respawn After Bedtime</figcaption>
-      </figure>
-    </section>
-    <section class="section shell" id="filmen" aria-labelledby="filmrubrik">
-      <div class="section-heading">
-        <p class="eyebrow"><span>01</span> Visning</p>
-        <h2 id="filmrubrik">Kortfilmen</h2>
-      </div>
-      <div class="film-frame" id="filmspelare">
-        <div class="film-message" id="film-placeholder">
-          <img src="images/gamepad.svg" alt="" width="40" height="40">
-          <p>Filmen är inte publicerad ännu.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Gaming som fritidsintresse. En egenproducerad kortfilm för laboration 3.1 i Bildbehandling II."
+    />
+    <title>3.1 Filma och redigera | Gaming efter läggdags</title>
+    <link rel="icon" type="image/svg+xml" href="images/gamepad.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/media-config.js"></script>
+    <script defer src="js/media.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#innehall">Hoppa till innehållet</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <div class="brand">
+          <img src="images/gamepad.svg" alt="" width="24" height="24" />
+          <span>Gaming<br />efter läggdags</span>
         </div>
+
+        <nav aria-label="Laborationer">
+          <a href="index.html" aria-current="page"
+            ><span class="sr">Laboration </span>3.1</a
+          >
+          <a href="labb-3-2.html"><span class="sr">Laboration </span>3.2</a>
+        </nav>
+
+        <span class="course">DT200G / BILDBEHANDLING II</span>
       </div>
-      <p class="muted note" id="film-note" hidden>Undertexterna går att slå på och av i spelaren. <a id="film-link" href="#">Öppna filmen på YouTube</a>.</p>
-    </section>
-    <section class="section shell" aria-labelledby="reflektion">
-      <div class="section-heading"><p class="eyebrow"><span>02</span> Redovisning</p><h2 id="reflektion">Bakom filmen</h2></div>
-      <!-- Skriv egna svar efter inspelning och test. -->
-      <div class="cards">
-        <article class="card"><span class="card-number" aria-hidden="true">01</span><h3>Slutsatser</h3><p>Vad gick bra? Vad fungerade mindre bra, och vad skulle jag göra annorlunda nästa gång?</p><p class="pending">Fylls i efter redigeringen.</p></article>
-        <article class="card"><span class="card-number" aria-hidden="true">02</span><h3>Utrustning och program</h3><p>Hur spelade jag in bild och ljud? Vilken kamera, kringutrustning och vilka program använde jag?</p><p class="pending">Fylls i efter inspelningen.</p></article>
-        <article class="card"><span class="card-number" aria-hidden="true">03</span><h3>Tillgänglighet</h3><p>Hur tillgänglig blev filmen, och vad skulle kunna förbättras, till exempel i textningen eller beskrivningen av bilden?</p><p class="pending">Fylls i efter att filmen testats.</p></article>
+    </header>
+
+    <main id="innehall">
+      <section class="intro shell" aria-labelledby="titel">
+        <div class="intro-copy">
+          <p class="eyebrow">
+            <span>01</span> Laboration 3.1 / Filma och redigera
+          </p>
+          <h1 id="titel">Gaming.<br /><em>Mer än ett spel.</em></h1>
+          <p class="lead">
+            En kortfilm om vad som gör gaming till ett fritidsintresse:
+            tekniken, spelupplevelsen och stunden vid datorn.
+          </p>
+          <a class="button" href="#filmen"
+            >Till filmen <span aria-hidden="true">↓</span></a
+          >
+        </div>
+
+        <figure class="intro-art">
+          <img
+            src="images/gaming.webp"
+            width="1420"
+            height="798"
+            alt="En person spelar vid en dator i ett mörkt rum med neonbelysning."
+          />
+          <figcaption>Illustration från Respawn After Bedtime</figcaption>
+        </figure>
+      </section>
+
+      <section class="section shell" id="filmen" aria-labelledby="filmrubrik">
+        <div class="section-heading">
+          <p class="eyebrow"><span>01</span> Visning</p>
+          <h2 id="filmrubrik">Kortfilmen</h2>
+        </div>
+
+        <div class="film-frame" id="filmspelare">
+          <div class="film-message" id="film-placeholder">
+            <img src="images/gamepad.svg" alt="" width="40" height="40" />
+            <p>Filmen laddas.</p>
+            <a href="https://youtu.be/bLIySjSfNes"
+              >Se filmen direkt på YouTube</a
+            >
+          </div>
+        </div>
+
+        <p class="muted note" id="film-note" hidden>
+          Undertexterna går att slå på och av i spelaren.
+          <a id="film-link" href="https://youtu.be/bLIySjSfNes"
+            >Öppna filmen på YouTube</a
+          >.
+        </p>
+      </section>
+
+      <section class="section shell" aria-labelledby="reflektion">
+        <div class="section-heading">
+          <p class="eyebrow"><span>02</span> Redovisning</p>
+          <h2 id="reflektion">Bakom filmen</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card-number" aria-hidden="true">01</span>
+            <h3>Slutsatser</h3>
+
+            <p>
+              Jag är överlag nöjd med resultatet och tycker att filmen förmedlar
+              den känsla jag ville uppnå. Genom att kombinera olika
+              kameravinklar, närbilder och en berättarröst har jag försökt visa
+              att gaming för mig handlar om mer än själva spelandet.
+            </p>
+
+            <p>
+              En utmaning var att filma i en relativt mörk miljö där datorns och
+              rummets belysning varierade. Jag arbetade därför med individuell
+              färgkorrigering av filmklippen för att skapa ett mer
+              sammanhängande visuellt uttryck.
+            </p>
+
+            <p>
+              Det som fungerade mindre bra var ljudinspelningen. Berättarrösten
+              upplevdes till en början som något skarp och senare något
+              instängd, vilket jag försökte förbättra genom ljudbearbetning. Vid
+              en framtida produktion skulle jag använda en bättre anpassad
+              mikrofon och lägga mer tid på inspelningsmiljön.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-number" aria-hidden="true">02</span>
+            <h3>Utrustning och program</h3>
+
+            <p>
+              Samtliga videoklipp filmades med en iPhone 15 Pro i 4K (3840 ×
+              2160 pixlar) med en bildfrekvens på 60 bilder per sekund. För att
+              få stabila bilder och olika kameravinklar använde jag ett stativ
+              samt kartonger i varierande storlek som stöd för kameran.
+            </p>
+
+            <p>
+              Berättarrösten spelades in separat med mikrofonen i mitt
+              HyperX-headset.
+            </p>
+
+            <ul>
+              <li>iPhone 15 Pro för filmning.</li>
+              <li>HyperX-headset för ljudinspelning.</li>
+              <li>Stativ och kartonger som kamerastöd.</li>
+              <li>Photopea för försättsbilden.</li>
+              <li>Audacity för inspelning av berättarrösten.</li>
+              <li>
+                DaVinci Resolve för videoredigering, färgkorrigering och
+                ljudbearbetning.
+              </li>
+            </ul>
+
+            <p>
+              Filmen består av en inledande försättsbild och sex egenfilmade
+              videosekvenser. Den färdiga filmen är cirka 57 sekunder lång och
+              exporterades i Full HD (1920 × 1080 pixlar) med 60 bilder per
+              sekund, i MP4-format med H.264 som videocodec. Genom att filma i
+              4K fick jag större möjlighet att beskära och justera bildutsnittet
+              under redigeringen utan att försämra den slutliga upplösningen.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-number" aria-hidden="true">03</span>
+            <h3>Tillgänglighet</h3>
+
+            <p>
+              För att göra filmen mer tillgänglig har jag lagt till svenska
+              dynamiska undertexter. Textningen har kontrollerats mot
+              berättarrösten och kan aktiveras eller avaktiveras av tittaren i
+              YouTubes videospelare.
+            </p>
+
+            <p>
+              Bakgrundsmusikens volym har sänkts för att berättarrösten ska vara
+              tydlig. Filmen startar inte automatiskt, vilket ger besökaren
+              kontroll över uppspelningen.
+            </p>
+
+            <p>
+              Tillgängligheten skulle kunna förbättras ytterligare genom
+              undertexter på fler språk och syntolkning för personer med
+              synnedsättning. Berättarrösten förmedlar filmens huvudsakliga
+              budskap men beskriver inte alla visuella detaljer. Eftersom
+              originalljudet från filmklippen har tagits bort består ljudbilden
+              enbart av berättarröst och bakgrundsmusik.
+            </p>
+          </article>
+        </div>
+
+        <p class="muted note">
+          Bakgrundsmusik: The Dragonborn Comes, arrangerad och framförd av
+          Malukah. Originalkomposition av Jeremy Soule från The Elder Scrolls V:
+          Skyrim.
+          <a href="https://www.youtube.com/watch?v=8rg2vkz72a8"
+            >Musikens källa</a
+          >.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>Mikael Emanuelsson</span>
+        <span>Bildbehandling II · Mittuniversitetet</span>
       </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="shell footer-inner"><span>Mikael Emanuelsson</span><span>Bildbehandling II · Mittuniversitetet</span></div></footer>
-</body>
+    </footer>
+  </body>
 </html>
