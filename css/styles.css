@@ -236,6 +236,7 @@ h2 {
   border-radius: 0.6rem;
   overflow: hidden;
   max-width: 57rem;
+  min-height: 202px;
 }
 .film-frame iframe {
   width: 100%;
