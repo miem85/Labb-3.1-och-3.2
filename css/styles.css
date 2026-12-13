@@ -393,3 +393,21 @@ h2 {
     background: rgba(0, 16, 31, 0.82);
   }
 }
+
+/* Responsiv anpassning av videobakgrunden */
+.video-hero {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.video-copy {
+  min-width: 0;
+}
+
+.hero-media {
+  max-width: 100%;
+}
+
+.card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
